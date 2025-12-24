@@ -36,7 +36,7 @@ int main()
     cout << "Public key: n = " << n << " e = " << e << endl;
     cout << "Private key: n = " << n << " d = " << d << endl;
 
-    cout << "Enter a positive number less than " << n << ": ";
+    cout << "Enter a positive number less than: " << n << ": ";
     cin >> m;
 
     c = modExp(m, e, n);
